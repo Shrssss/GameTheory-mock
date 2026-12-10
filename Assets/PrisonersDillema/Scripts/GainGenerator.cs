@@ -20,15 +20,12 @@ public class GainGenerator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //0-5までのランダムな利得値を代入
-        ownGain=Random.Range(0,5);
+        //利得値を代入
+        ownGain=GameData.getGain(x,y,z);
 
         //テキストに適応
         gainText=GetComponent<TextMeshProUGUI>();
         gainText.text=ownGain.ToString();
-
-        //利得表配列に保存
-        GameData.setGain(x,y,z,ownGain);
 
     }
 }

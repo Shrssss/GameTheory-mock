@@ -4,6 +4,14 @@ using UnityEngine;
 public static class GameData
 {
 
+    //プレイヤー2名前提
+    private static int playerCount=2;
+
+    public static int getPlayerCount()
+    {
+        return playerCount;
+    }
+
     /// 利得表配列
     /// 
     /// table[
@@ -14,6 +22,10 @@ public static class GameData
     public static int[,,] getTable()
     {
         return table;
+    }
+    public static void setTable(int[,,]table)
+    {
+        GameData.table=table;
     }
     //要素用アクセッサ
     public static void setGain(int x,int y,int z,int gain)
@@ -27,43 +39,26 @@ public static class GameData
 
 
     //プレイヤーごとのスコア
-    private static int score1;
-    private static int score2;
-    public static int getScores(int scoreNum)
+    private static int[] scores=new int[playerCount];
+    public static int getScores(int playerNum)
     {
-        if (scoreNum == 1)
-        {
-            return score1;
-        }
-        else
-        {
-            return score2;
-        }
+        return scores[playerNum];
     }
-    public static void setScores(int score1,int score2)
+    public static void setScores(int[] scores)
     {
-        GameData.score1=score1;
-        GameData.score2=score2;
+        GameData.scores=scores;
     }
 
 
     //プレイヤーごとの選択した戦略
-    private static int player1Choice;
-    private static int player2Choice;
+    private static int[] choises=new int[playerCount];
     public static int getChoice(int playerNum)
     {
-        return playerNum==1?player1Choice:player2Choice;
+        return choises[playerNum];
     }
     public static void setChoice(int playerNum,int strat)
     {
-        if (playerNum == 1)
-        {
-            player1Choice=strat;
-        }
-        else
-        {
-            player2Choice=strat;
-        }
+        choises[playerNum]=strat;
     }
 
     //ターン：turn1->プレイヤー１

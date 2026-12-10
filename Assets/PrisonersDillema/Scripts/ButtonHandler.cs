@@ -26,7 +26,7 @@ public class ButtonHandler : MonoBehaviour
     public void OnClick()
     {
         //選択した戦略を保存する: turn=プレイヤー番号
-        GameData.setChoice(GameData.getTurn(),strat);
+        GameData.setChoice(GameData.getTurn()-1,strat);
         //ターンを進める
         engine.nextTurn();
     }

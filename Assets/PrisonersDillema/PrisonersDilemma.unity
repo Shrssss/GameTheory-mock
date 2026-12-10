@@ -365,7 +365,7 @@ GameObject:
   - component: {fileID: 445815124}
   - component: {fileID: 445815127}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2088,13 +2088,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a457503d2c240f343ba563466bcc7a9a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  scores:
+  scoreTexts:
   - {fileID: 1246907641}
   - {fileID: 927479023}
   buttons:
   - {fileID: 445815122}
   - {fileID: 2025659209}
   turnText: {fileID: 1918374305}
+  isEasy: 1
 --- !u!1 &1443459339
 GameObject:
   m_ObjectHideFlags: 0
@@ -2844,7 +2845,7 @@ GameObject:
   - component: {fileID: 2025659211}
   - component: {fileID: 2025659214}
   m_Layer: 5
-  m_Name: Button (1)
+  m_Name: ButtonB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
